@@ -1,0 +1,343 @@
+</script><!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Friendship Day DR. SEJAL 🤍</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+<script>
+window.onload = function () {
+  const song = document.getElementById("song");
+  if (song) {
+    song.play().catch(() => {});
+  }
+};
+</script>
+body{
+
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:linear-gradient(135deg,#ff758c,#ffb199);
+
+}
+
+.container{
+
+width:90%;
+max-width:420px;
+
+background:rgba(255,255,255,0.92);
+
+border-radius:30px;
+
+padding:30px 20px;
+
+text-align:center;
+
+box-shadow:0 0 40px rgba(255,0,100,0.4);
+
+animation:open 1.5s ease;
+
+}
+
+@keyframes open{
+
+from{
+transform:scale(0) rotate(180deg);
+opacity:0;
+}
+
+to{
+transform:scale(1) rotate(0);
+opacity:1;
+}
+
+}
+
+
+.envelope{
+
+font-size:80px;
+
+animation:float 2s infinite;
+
+}
+
+
+@keyframes float{
+
+50%{
+transform:translateY(-15px);
+}
+
+}
+
+
+h1{
+
+color:#ff3366;
+font-size:30px;
+
+}
+
+
+.name{
+
+margin-top:10px;
+font-size:26px;
+color:#ff6699;
+
+}
+
+
+#text{
+
+margin-top:20px;
+
+font-size:17px;
+
+line-height:1.6;
+
+color:#444;
+
+min-height:130px;
+
+}
+
+
+button{
+
+margin-top:20px;
+
+padding:13px 30px;
+
+border:none;
+
+border-radius:30px;
+
+background:#ff3366;
+
+color:white;
+
+font-size:17px;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+<div class="envelope">
+✉️
+</div>
+
+<h1>
+A Secret Letter For
+</h1>
+
+<div class="name">
+DR. SEJAL 😙🤍
+</div>
+
+<div id="text"></div>
+
+<button onclick="openLetter()">
+Open My Heart ❤️
+</button>
+
+<audio id="song" controls loop>
+    <source src="./song.mp3" type="audio/mpeg">
+</audio>
+
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+
+<script>
+
+let message = 
+"Happy Friendship Day DR. SEJAL 😙🤍\n\n" +
+"Kuch log zindagi me sirf dost bankar nahi aate,\n" +
+"woh ek special feeling ban jaate hain ❤️\n\n" +
+"Tumhari smile, tumhari care aur tumhari choti-choti baatein mere liye bahut special hain ✨\n\n" +
+"Thank you meri life me aane ke liye aur har moment ko beautiful banane ke liye 🌹\n\n" +
+"Tum hamesha khush raho aur aise hi smile karti raho 🤍";
+
+
+let index=0;8
+
+
+function typeText(){
+
+if(index < message.length){
+
+let ch=message.charAt(index);
+
+if(ch=="\n"){
+document.getElementById("text").innerHTML += "<br>";
+}
+else{
+document.getElementById("text").innerHTML += ch;
+}
+
+index++;
+
+setTimeout(typeText,60);
+
+}
+
+}
+
+
+function openLetter(){
+
+document.getElementById("song").play();
+
+confetti({
+
+particleCount:200,
+spread:120,
+origin:{
+y:0.6
+}
+
+});
+
+typeText();
+
+}
+
+
+function createHeart(){
+
+let heart=document.createElement("div");
+
+heart.innerHTML="❤️";
+
+heart.style.position="absolute";
+heart.style.left=Math.random()*100+"%";
+heart.style.bottom="-30px";
+heart.style.fontSize=(20+Math.random()*25)+"px";
+heart.style.animation="rise 5s linear";
+
+document.body.appendChild(heart);
+
+
+setTimeout(()=>{
+
+heart.remove();
+
+},5000);
+
+}
+
+
+setInterval(createHeart,500);
+
+
+</script><style>
+
+@keyframes rise{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+
+}
+
+
+.sparkle{
+
+position:absolute;
+font-size:20px;
+animation:shine 3s linear infinite;
+
+}
+
+
+@keyframes shine{
+
+0%{
+opacity:0;
+transform:scale(0);
+}
+
+50%{
+opacity:1;
+}
+
+100%{
+opacity:0;
+transform:scale(1.5);
+}
+
+}
+
+</style>
+
+
+<script>
+
+function sparkle(){
+
+let s=document.createElement("div");
+
+s.className="sparkle";
+
+s.innerHTML="✨";
+
+s.style.left=Math.random()*100+"%";
+s.style.top=Math.random()*100+"%";
+
+document.body.appendChild(s);
+
+
+setTimeout(()=>{
+
+s.remove();
+
+},3000);
+
+}
+
+
+setInterval(sparkle,700);
+
+
+
+</script>
+
+
+</body>
+</html><!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/htm
